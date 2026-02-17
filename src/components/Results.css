@@ -1,0 +1,24 @@
+.results-container {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .results-container h2 {
+    margin-bottom: 20px;
+  }
+  
+  .results-container ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns of equal width */
+    gap: 20px; /* Space between items */
+    list-style: none; /* Remove bullet points */
+    padding: 0; /* Remove default padding */
+  }
+  
+  .results-container li {
+    text-align: center; /* Center-align content */
+    border: 1px solid #ccc; /* Optional: Add a border for better visibility */
+    border-radius: 8px; /* Optional: Rounded corners */
+    padding: 10px; /* Add padding inside each item */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for better appearance */
+  }
